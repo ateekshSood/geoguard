@@ -1,0 +1,134 @@
+{
+  "zones": [
+    {
+      "zone_id": "zone-dehradun-mussoorie",
+      "name": "Dehradun–Mussoorie Road (NH-707A)",
+      "region": "Uttarakhand, India",
+      "coordinates": { "lat": 30.4021, "lon": 78.0880 },
+      "polygon": [
+        { "lat": 30.4095, "lon": 78.0810 },
+        { "lat": 30.4095, "lon": 78.0955 },
+        { "lat": 30.3950, "lon": 78.0955 },
+        { "lat": 30.3950, "lon": 78.0810 }
+      ],
+      "thresholds": {
+        "rainfall_watch": 80.0,
+        "rainfall_normal": 50.0,
+        "soil_moisture_warning": 75.0,
+        "soil_moisture_drop": 60.0,
+        "soil_moisture_normal": 55.0,
+        "slope_tilt_critical": 25.0,
+        "slope_tilt_normal": 15.0,
+        "secondary_slide_abort": 38.0
+      },
+      "shelters": [
+        {
+          "shelter_id": "shelter-rajpur-hall",
+          "name": "Rajpur Community Relief Hall",
+          "location": { "lat": 30.3885, "lon": 78.0920 },
+          "capacity": 350
+        },
+        {
+          "shelter_id": "shelter-mussoorie-ground",
+          "name": "Mussoorie Library Assembly Ground",
+          "location": { "lat": 30.4598, "lon": 78.0644 },
+          "capacity": 500
+        }
+      ],
+      "citizens": [
+        { "citizen_id": "cit-ddn-01", "name": "Aarav Rawat", "phone": "+91-98100-11001", "location": { "lat": 30.4030, "lon": 78.0875 } },
+        { "citizen_id": "cit-ddn-02", "name": "Meera Bisht", "phone": "+91-98100-11002", "location": { "lat": 30.4012, "lon": 78.0891 } },
+        { "citizen_id": "cit-ddn-03", "name": "Vikram Negi", "phone": "+91-98100-11003", "location": { "lat": 30.4005, "lon": 78.0868 } }
+      ]
+    },
+    {
+      "zone_id": "zone-joshimath",
+      "name": "Joshimath Marwari Slope",
+      "region": "Chamoli, Uttarakhand",
+      "coordinates": { "lat": 30.5506, "lon": 79.5660 },
+      "polygon": [
+        { "lat": 30.5570, "lon": 79.5580 },
+        { "lat": 30.5570, "lon": 79.5740 },
+        { "lat": 30.5440, "lon": 79.5740 },
+        { "lat": 30.5440, "lon": 79.5580 }
+      ],
+      "thresholds": {
+        "rainfall_watch": 80.0,
+        "rainfall_normal": 50.0,
+        "soil_moisture_warning": 75.0,
+        "soil_moisture_drop": 60.0,
+        "soil_moisture_normal": 55.0,
+        "slope_tilt_critical": 25.0,
+        "slope_tilt_normal": 15.0,
+        "secondary_slide_abort": 38.0
+      },
+      "shelters": [
+        {
+          "shelter_id": "shelter-narsingh-camp",
+          "name": "Narsingh Temple Relief Camp",
+          "location": { "lat": 30.5554, "lon": 79.5602 },
+          "capacity": 400
+        },
+        {
+          "shelter_id": "shelter-auli-base",
+          "name": "Auli Base Safe Assembly Area",
+          "location": { "lat": 30.5365, "lon": 79.5715 },
+          "capacity": 600
+        }
+      ],
+      "citizens": [
+        { "citizen_id": "cit-jsh-01", "name": "Kavita Bhandari", "phone": "+91-98100-22001", "location": { "lat": 30.5511, "lon": 79.5655 } },
+        { "citizen_id": "cit-jsh-02", "name": "Rohan Joshi", "phone": "+91-98100-22002", "location": { "lat": 30.5498, "lon": 79.5671 } },
+        { "citizen_id": "cit-jsh-03", "name": "Sunita Semwal", "phone": "+91-98100-22003", "location": { "lat": 30.5502, "lon": 79.5642 } }
+      ]
+    },
+    {
+      "zone_id": "zone-nainital",
+      "name": "Nainital Balia Nala Ridge",
+      "region": "Nainital, Uttarakhand",
+      "coordinates": { "lat": 29.3803, "lon": 79.4636 },
+      "polygon": [
+        { "lat": 29.3860, "lon": 79.4570 },
+        { "lat": 29.3860, "lon": 79.4710 },
+        { "lat": 29.3740, "lon": 79.4710 },
+        { "lat": 29.3740, "lon": 79.4570 }
+      ],
+      "thresholds": {
+        "rainfall_watch": 80.0,
+        "rainfall_normal": 50.0,
+        "soil_moisture_warning": 75.0,
+        "soil_moisture_drop": 60.0,
+        "soil_moisture_normal": 55.0,
+        "slope_tilt_critical": 25.0,
+        "slope_tilt_normal": 15.0,
+        "secondary_slide_abort": 38.0
+      },
+      "shelters": [
+        {
+          "shelter_id": "shelter-flats-ground",
+          "name": "Nainital Flats Relief Ground",
+          "location": { "lat": 29.3919, "lon": 79.4542 },
+          "capacity": 450
+        }
+      ],
+      "citizens": [
+        { "citizen_id": "cit-ntl-01", "name": "Devendra Pant", "phone": "+91-98100-33001", "location": { "lat": 29.3810, "lon": 79.4628 } },
+        { "citizen_id": "cit-ntl-02", "name": "Anjali Verma", "phone": "+91-98100-33002", "location": { "lat": 29.3795, "lon": 79.4644 } }
+      ]
+    }
+  ],
+  "rescue_teams": [
+    {
+      "team_id": "team-sdrf-alpha",
+      "name": "SDRF Mountain Unit Alpha",
+      "base_location": { "lat": 30.3540, "lon": 78.0660 },
+      "members_count": 12
+    },
+    {
+      "team_id": "team-ndrf-bravo",
+      "name": "NDRF Rapid Response Bravo",
+      "base_location": { "lat": 30.5420, "lon": 79.5550 },
+      "members_count": 16
+    }
+  ]
+}
