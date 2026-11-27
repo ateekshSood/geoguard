@@ -3,7 +3,13 @@ name = "geoguard-backend"
 version = "0.1.0"
 description = "GeoGuard — Real-time Landslide Early Warning & Rescue Orchestration Backend"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "sqlalchemy>=2.0.36",
+    "pydantic>=2.10.0",
+    "httpx>=0.28.0",
+]
 
 [dependency-groups]
 dev = [

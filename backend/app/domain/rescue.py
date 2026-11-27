@@ -124,6 +124,10 @@ class RescueOperation:
         self.evacuation_progress.confirm_citizen(citizen_id)
         return self.evacuation_progress
 
+    def _elapsed_seconds(self, end_time: datetime) -> float:
+        start = self.created_at if self.created_at.tzinfo else self.created_at.replace(tzinfo=UTC)
+        return round((end_time - start).total_seconds(), 2)
+
     def all_citizens_evacuated(self, *, on_site_override: bool = False) -> RescueStatus:
         """Close the Fork/Join loop and transition ActiveRescue -> Completed.
 
@@ -143,7 +147,7 @@ class RescueOperation:
         prev = self.status
         self.status = RescueStatus.COMPLETED
         self.completed_at = datetime.now(UTC)
-        duration_sec = round((self.completed_at - self.created_at).total_seconds(), 2)
+        duration_sec = self._elapsed_seconds(self.completed_at)
         self.metrics = {
             "duration_seconds": duration_sec,
             "citizens_confirmed": self.evacuation_progress.confirmed_count,
@@ -161,7 +165,7 @@ class RescueOperation:
         self.status = RescueStatus.ABORTED
         self.abort_reason = reason
         self.completed_at = datetime.now(UTC)
-        duration_sec = round((self.completed_at - self.created_at).total_seconds(), 2)
+        duration_sec = self._elapsed_seconds(self.completed_at)
         self.metrics = {
             "duration_seconds": duration_sec,
             "citizens_confirmed": self.evacuation_progress.confirmed_count,
